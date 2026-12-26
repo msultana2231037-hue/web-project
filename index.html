@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillUnlock - Learning Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+
+
+        <a href="#" onclick="showPage('dashboard')">🏠 Dashboard</a>
+
+        <a href="#" onclick="showPage('courses')">📚 My Courses</a>
+
+        <a href="#" onclick="showPage('progress')">📊 My Progress</a>
+
+        <div class="sidebar-bottom">
+            <h3>Keep Learning!</h3>
+            <p>Small steps, big achievements.</p>
+        </div>
+
+    </div>
+
+
+    <!-- Main Section -->
+    <div class="main">
+
+        <!-- Header -->
+        <div class="header">
+
+            <div>
+                <h2 id="page-heading">Dashboard</h2>
+                <p>Welcome to your learning journey!</p>
+            </div>
+
+            <div class="student">
+                👩‍🎓 Student
+            </div>
+
+        </div>
+
+
+        <!-- Dashboard -->
+        <div id="dashboard" class="page">
+
+            <div class="welcome">
+
+                <h1>Learn. Practice. Unlock.</h1>
+
+                <p>Complete quizzes to unlock your next learning level.</p>
+
+                <button onclick="showPage('courses')">
+                    Explore Courses →
+                </button>
+
+            </div>
+
+
+            <!-- Statistics -->
+            <div class="stats">
+
+                <div class="card">
+                    <h3>📚 Completed Topics</h3>
+                    <h1 id="completed-count">0</h1>
+                </div>
+
+                <div class="card">
+                    <h3>🔓 Unlocked Topics</h3>
+                    <h1 id="unlocked-count">1</h1>
+                </div>
+
+                <div class="card">
+                    <h3>⭐ Average Score</h3>
+                    <h1 id="average-score">0%</h1>
+                </div>
+
+            </div>
+
+
+            <!-- Learning Progress -->
+            <div class="section-title">
+
+                <h2>Your Learning Path</h2>
+
+                <p id="overall-label">0% Complete</p>
+
+            </div>
+
+            <div class="progress-bar">
+                <div id="overall-bar"></div>
+            </div>
+
+            <div id="dashboard-courses" class="course-grid"></div>
+
+        </div>
+
+
+        <!-- Courses -->
+        <div id="courses" class="page">
+
+            <h1>My Courses 📚</h1>
+
+            <p class="subtitle">Complete each level to unlock the next one.</p>
+
+            <div id="course-list" class="course-grid"></div>
+
+        </div>
+
+
+        <!-- Study Materials -->
+        <div id="lesson" class="page">
+
+            <button class="back-btn" onclick="showPage('courses')">
+                ← Back to Courses
+            </button>
+
+            <div id="lesson-content"></div>
+
+        </div>
+
+
+        <!-- Quiz -->
+        <div id="quiz" class="page">
+
+            <button class="back-btn" onclick="showPage('courses')">
+                ← Back to Courses
+            </button>
+
+            <div id="quiz-content"></div>
+
+        </div>
+
+
+        <!-- Progress -->
+        <div id="progress" class="page">
+
+            <h1>My Progress 📊</h1>
+
+            <p class="subtitle">Track your learning progress.</p>
+
+            <div id="progress-details"></div>
+
+            <button class="reset-btn" onclick="resetProgress()">
+                Reset All Progress
+            </button>
+
+        </div>
+
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 SkillUnlock | Learn something new every day.</p>
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
